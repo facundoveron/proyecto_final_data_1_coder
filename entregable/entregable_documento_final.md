@@ -78,3 +78,26 @@ Este dataset contiene informacion sobre el alojamiento de airbnb. Muestra inform
 - `review_scores_rating`, `review_scores_accuracy`, `review_scores_cleanliness`, `review_scores_checkin`, `review_scores_communication`, `review_scores_location`, `review_scores_value`: Desglose detallado de las puntuaciones de las revisiones.
 - `reviews_per_month`: Número promedio de reseñas por mes.
 - `estimated_occupancy_l365d`, `estimated_revenue_l365d`: Estimación de ocupación e ingresos durante los últimos 365 días.
+
+----
+
+# Limpieza y Análisis Exploratorio (EDA)
+
+## Saneamiento: 
+
+### Tratamiento de nulos
+
+### Duplicados 
+
+### Errores de tipo
+
+## Visualización: 
+
+Al menos 3 gráficos significativos que revelen patrones o correlaciones. No pongas gráficos por poner; explica qué significa cada uno.
+
+
+## Analizando los precios (variable objetivo)
+La media del precio es 207.03, la mediana es 136.00.
+La diferencia entre ambas es 71.03.
+Por lo tanto, presenta asimetría positiva (sesgo a la derecha).
+
